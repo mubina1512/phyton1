@@ -1,0 +1,15 @@
+print(21+365)
+print(2025-2012)
+print(22*15)
+print(248/4)
+ism=input("Ismingizni kiriting: ")
+familya=input("Familyangizni kiriting: ")
+yosh=int(input("Yoshingizni kiriting: "))
+print(81/3)
+print(81//3)
+r = float(input("Doira radiusini kiriting: "))
+pi = 3.14
+yuza = pi * (r ** 2)
+uzunlik = 2 * pi * r
+print("Doira yuzi:", yuza)
+print("Aylana uzunligi:", uzunlik)
